@@ -160,11 +160,5 @@ public class VanillaEntityType<T extends Entity> extends EntityTypeDefinition<T>
             BuiltInJavaRegistries.ENTITY_TYPE.register(type.mcpl().ordinal(), MinecraftKey.identifierToKey(type.identifier()), definition);
             return definition;
         }
-
-        public VanillaEntityType<T> build(boolean register) {
-            if (register)
-                return build();
-            return new VanillaEntityType<>(factory, type, width, height, offset, bedrockDefinition, translators);
-        }
     }
 }
