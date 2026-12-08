@@ -3,7 +3,7 @@
   "component": {
     "group": "org.cloudburstmc.netty",
     "module": "netty-transport-raknet",
-    "version": "2.0.0.CR6-chunksmith.1",
+    "version": "2.0.0.CR6-chunksmith.2",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -28,7 +28,7 @@
           "group": "org.cloudburstmc.netty",
           "module": "netty-transport-common",
           "version": {
-            "requires": "2.0.0.CR6-chunksmith.1"
+            "requires": "2.0.0.CR6-chunksmith.2"
           }
         },
         {
@@ -83,13 +83,13 @@
       ],
       "files": [
         {
-          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.1.jar",
-          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.1.jar",
-          "size": 164029,
-          "sha512": "a6dba16d2273ea4dc06a04cf066041bd80f9d3f768c2a465347acd6443b0d9246278209345c22d10011b9fea705d7d31a07e846f666c7b320ae73d9ff9020c5c",
-          "sha256": "005f876f60b4d6aaf151d37e1e1f7b4444af1064ce1842622f2e75f6fb3e255b",
-          "sha1": "0783ebe50b5a3517cfc290de6bc4d7314e2bc94b",
-          "md5": "f92e43636d780ab88f289da230314e23"
+          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.2.jar",
+          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.2.jar",
+          "size": 164289,
+          "sha512": "cea578cb02a70eef33e386cecf29ac55860c41e7564d3fec9c86ba35cbe39f15209b2a472e96707702f729bb47abbc983ba66cc9bb507646647779e9c3aa1d67",
+          "sha256": "002d48f54b3dfacfa52ad77f1de3103813ad5d2d8c43026194aaaa31f1ad6d16",
+          "sha1": "1d537bafa91c3e4c29801e11e3d29e710b24d9ca",
+          "md5": "8071108dd92f3e78684ae35c2a629656"
         }
       ]
     },
@@ -107,7 +107,7 @@
           "group": "org.cloudburstmc.netty",
           "module": "netty-transport-common",
           "version": {
-            "requires": "2.0.0.CR6-chunksmith.1"
+            "requires": "2.0.0.CR6-chunksmith.2"
           }
         },
         {
@@ -162,13 +162,13 @@
       ],
       "files": [
         {
-          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.1.jar",
-          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.1.jar",
-          "size": 164029,
-          "sha512": "a6dba16d2273ea4dc06a04cf066041bd80f9d3f768c2a465347acd6443b0d9246278209345c22d10011b9fea705d7d31a07e846f666c7b320ae73d9ff9020c5c",
-          "sha256": "005f876f60b4d6aaf151d37e1e1f7b4444af1064ce1842622f2e75f6fb3e255b",
-          "sha1": "0783ebe50b5a3517cfc290de6bc4d7314e2bc94b",
-          "md5": "f92e43636d780ab88f289da230314e23"
+          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.2.jar",
+          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.2.jar",
+          "size": 164289,
+          "sha512": "cea578cb02a70eef33e386cecf29ac55860c41e7564d3fec9c86ba35cbe39f15209b2a472e96707702f729bb47abbc983ba66cc9bb507646647779e9c3aa1d67",
+          "sha256": "002d48f54b3dfacfa52ad77f1de3103813ad5d2d8c43026194aaaa31f1ad6d16",
+          "sha1": "1d537bafa91c3e4c29801e11e3d29e710b24d9ca",
+          "md5": "8071108dd92f3e78684ae35c2a629656"
         }
       ]
     },
@@ -182,13 +182,13 @@
       },
       "files": [
         {
-          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.1-javadoc.jar",
-          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.1-javadoc.jar",
-          "size": 295329,
-          "sha512": "5036f9ff454b67f89c2eaad87b70c7e2886a0e8c7479473829827ae6af22a77bbe549466604671956dd21c7a3bf6779babefc05832eba19ebe101863ae65d51c",
-          "sha256": "39ace667734cde9ddc6b1fe6a952c6f4205c2b30975da5db187cf184f5b77a55",
-          "sha1": "e94eed44f936c3f38b746013e64d076922b832ac",
-          "md5": "01281e917fe47817f614e5c7e74f0e60"
+          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.2-javadoc.jar",
+          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.2-javadoc.jar",
+          "size": 296101,
+          "sha512": "53daf93d333eb3db1e2d77382029918bf19ed984976e4289fe451bf6222ea4ca008f0c906ae8d2f9b59fe834be8f97b1835d2783d3e6968ded60c4edc228a09a",
+          "sha256": "8db28668796b7eb92024415bb89cb0c71ea23a8d062f82651cd3450c7dc6f20f",
+          "sha1": "e1d42c3cc7c72bdc62558078b5bef346a2bbee73",
+          "md5": "d38686a72047974f17990f017a5ae9fd"
         }
       ]
     },
@@ -202,13 +202,13 @@
       },
       "files": [
         {
-          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.1-sources.jar",
-          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.1-sources.jar",
-          "size": 119049,
-          "sha512": "8fe6716f080bdd7b64925753a341aa7cc29c0068e7cc75d76d3b336520f8b23528851d74a3b8603e4210884de4dbe5c6e3614edcbf51ea3ed1ade95acd1086cb",
-          "sha256": "c5251fecb92b5d5d822a73146724b956b5cc50bcb099ed358f1cb1f0ddf51398",
-          "sha1": "a04eff5fb98e6a9db534148c31507ed9d509e227",
-          "md5": "82a9940b591399ee9351f9b45e9aff5a"
+          "name": "netty-transport-raknet-2.0.0.CR6-chunksmith.2-sources.jar",
+          "url": "netty-transport-raknet-2.0.0.CR6-chunksmith.2-sources.jar",
+          "size": 119366,
+          "sha512": "4e6244236477265eb294bc8a8204ed23b9d49ea29551a655594bc9592a5ca15a1a1d7d73a58b4cef38341be968c25db8323afe732ef951db7ebf4d062c03c692",
+          "sha256": "c5979c20f0138c04b130aa821c39133beff0e82ace36e72acd12eda7b73f906c",
+          "sha1": "aedb4b4b14b8fb0d7540e5c956241775418444f3",
+          "md5": "68800431462782a0b36898d95e5b3e0a"
         }
       ]
     }

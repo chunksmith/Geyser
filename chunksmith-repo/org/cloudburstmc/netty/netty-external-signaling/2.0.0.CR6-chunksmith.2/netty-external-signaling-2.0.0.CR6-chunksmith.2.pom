@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.cloudburstmc.netty</groupId>
   <artifactId>netty-external-signaling</artifactId>
-  <version>2.0.0.CR6-chunksmith.1</version>
+  <version>2.0.0.CR6-chunksmith.2</version>
   <url>https://github.com/CloudburstMC/Network</url>
   <inceptionYear>2018</inceptionYear>
   <licenses>
@@ -48,7 +48,7 @@
     <dependency>
       <groupId>org.cloudburstmc.netty</groupId>
       <artifactId>netty-transport-nethernet</artifactId>
-      <version>2.0.0.CR6-chunksmith.1</version>
+      <version>2.0.0.CR6-chunksmith.2</version>
       <scope>compile</scope>
     </dependency>
     <dependency>

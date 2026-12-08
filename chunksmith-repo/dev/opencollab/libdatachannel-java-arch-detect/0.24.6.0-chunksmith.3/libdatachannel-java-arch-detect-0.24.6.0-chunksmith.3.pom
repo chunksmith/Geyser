@@ -3,12 +3,12 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>dev.opencollab</groupId>
   <artifactId>libdatachannel-java-arch-detect</artifactId>
-  <version>0.24.6.0-chunksmith.2</version>
+  <version>0.24.6.0-chunksmith.3</version>
   <dependencies>
     <dependency>
       <groupId>dev.opencollab</groupId>
       <artifactId>libdatachannel-java</artifactId>
-      <version>0.24.6.0-20261029.091642-10</version>
+      <version>0.24.6.0-20261201.112142-16</version>
       <scope>compile</scope>
     </dependency>
     <dependency>

@@ -3,7 +3,7 @@
   "component": {
     "group": "org.cloudburstmc.netty",
     "module": "netty-transport-nethernet",
-    "version": "2.0.0.CR6-chunksmith.1",
+    "version": "2.0.0.CR6-chunksmith.2",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -28,7 +28,7 @@
           "group": "org.cloudburstmc.netty",
           "module": "netty-transport-common",
           "version": {
-            "requires": "2.0.0.CR6-chunksmith.1"
+            "requires": "2.0.0.CR6-chunksmith.2"
           }
         },
         {
@@ -91,19 +91,19 @@
           "group": "dev.opencollab",
           "module": "libdatachannel-java",
           "version": {
-            "requires": "0.24.6.0-20261029.091642-10"
+            "requires": "0.24.6.0-20261201.112142-16"
           }
         }
       ],
       "files": [
         {
-          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1.jar",
-          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1.jar",
-          "size": 269712,
-          "sha512": "e642f75400e6416202eb385686ea1190121b555d9b03013fa827c4552f486425f74bd8d2a9de0ddc401e38fdb13f9d6a9a40efe9b76c1b41c4e6b0268504fabb",
-          "sha256": "1b1cd702e1af28453cb6676edf7090299d4bd9fbe037a2166c7042ecae2c310c",
-          "sha1": "da81c2ef3fd9a0237c1094e048eac2173f11ebdb",
-          "md5": "7139a7e6dd411fe3cbe1081917fa1107"
+          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2.jar",
+          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2.jar",
+          "size": 269774,
+          "sha512": "cec5347d790922d6f54929feed3946ca74d7491da9a2b2e00c77c87fd860b26dc1897bf767556a805a3371ae79dd5f86e25c11fa1f07b0f3c7fc19dbe07e121c",
+          "sha256": "0a85f62179650d95ad2048829a292c7ca47d557a759f456de27126bdb6ca2198",
+          "sha1": "2a54f63b8f424944a23f89be60a957402306cdfb",
+          "md5": "dd466904ec27dae0055a1e18551662de"
         }
       ]
     },
@@ -142,7 +142,7 @@
           "group": "org.cloudburstmc.netty",
           "module": "netty-transport-common",
           "version": {
-            "requires": "2.0.0.CR6-chunksmith.1"
+            "requires": "2.0.0.CR6-chunksmith.2"
           }
         },
         {
@@ -205,19 +205,19 @@
           "group": "dev.opencollab",
           "module": "libdatachannel-java",
           "version": {
-            "requires": "0.24.6.0-20261029.091642-10"
+            "requires": "0.24.6.0-20261201.112142-16"
           }
         }
       ],
       "files": [
         {
-          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1.jar",
-          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1.jar",
-          "size": 269712,
-          "sha512": "e642f75400e6416202eb385686ea1190121b555d9b03013fa827c4552f486425f74bd8d2a9de0ddc401e38fdb13f9d6a9a40efe9b76c1b41c4e6b0268504fabb",
-          "sha256": "1b1cd702e1af28453cb6676edf7090299d4bd9fbe037a2166c7042ecae2c310c",
-          "sha1": "da81c2ef3fd9a0237c1094e048eac2173f11ebdb",
-          "md5": "7139a7e6dd411fe3cbe1081917fa1107"
+          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2.jar",
+          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2.jar",
+          "size": 269774,
+          "sha512": "cec5347d790922d6f54929feed3946ca74d7491da9a2b2e00c77c87fd860b26dc1897bf767556a805a3371ae79dd5f86e25c11fa1f07b0f3c7fc19dbe07e121c",
+          "sha256": "0a85f62179650d95ad2048829a292c7ca47d557a759f456de27126bdb6ca2198",
+          "sha1": "2a54f63b8f424944a23f89be60a957402306cdfb",
+          "md5": "dd466904ec27dae0055a1e18551662de"
         }
       ]
     },
@@ -231,13 +231,13 @@
       },
       "files": [
         {
-          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1-javadoc.jar",
-          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1-javadoc.jar",
-          "size": 447574,
-          "sha512": "20ad3fc106c72f88c9d5defa5234d00bd303679a79ccfb5a37ba317928c1562a8175f9dc5398a99d6a7ab7bae2eef8a357223f086094f4e9b5aace1ebfd61d19",
-          "sha256": "909b5685bb0b9b37b6cc54736b12b5f259c07ec71a3949b37190cfc85e0943ea",
-          "sha1": "e7831634e7fc15351c38bb4bee4ab892c01e2367",
-          "md5": "425206c8696da7740762ee0f11a2a317"
+          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2-javadoc.jar",
+          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2-javadoc.jar",
+          "size": 447908,
+          "sha512": "7fb7c2ea75f908df2e99a40fc4808c0543566c16605c21ab455a1179b837366ae86f3f9bce053f1692a6c3a5f581377206f16602476054d466735357dee14c27",
+          "sha256": "960908d957aefb57160eef342473e2a042bd74471bfb075c20afaf79113cee21",
+          "sha1": "073990b41b39d490d6fe890f06ed4e456e12ef0f",
+          "md5": "b7940cc5cf20cf0fa43cdf7593a329e6"
         }
       ]
     },
@@ -251,13 +251,13 @@
       },
       "files": [
         {
-          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1-sources.jar",
-          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.1-sources.jar",
-          "size": 176487,
-          "sha512": "7b158fe54c1dd9ff8489acbffa4d0be78d997563b7fffd30af65c7184b327742b9191e0111cdc66bb605d3339f6bf825d3f8d2593ae84baab1ccd6879b0ba10e",
-          "sha256": "08220ad1fa777fd3b6e0b3b7eadb20c61f70dcf133f342939cee71d75d154a39",
-          "sha1": "113afbc10247e72b13dcc7f11233607f793b3c5c",
-          "md5": "839f7fc43a6afbc073de350ea3198a2a"
+          "name": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2-sources.jar",
+          "url": "netty-transport-nethernet-2.0.0.CR6-chunksmith.2-sources.jar",
+          "size": 176703,
+          "sha512": "02276fc4e4e9cab6b9f8a9177f82b1c4ad1e6120544d2544cffc95570732c7d2489dc90194ff305bdfd659e329c9deed330b50e0db3b4a42e853ffed06c58442",
+          "sha256": "1009e8bab5926e1643c80e41fc06bbf6c1b66e33715e346c9fd7d1b8ed6a41a2",
+          "sha1": "48b1e61af5926bf71dfe5ba75a84b7fb7d53439a",
+          "md5": "63658a7e95e4469683d36d641e4ff2f8"
         }
       ]
     }
